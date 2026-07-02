@@ -1,0 +1,13 @@
+# Output directory
+/out/
+
+# Build artifacts
+/yt-downloader
+/bin/
+*.exe
+*.test
+*.out
+
+# Go workspace
+go.work
+go.work.sum
