@@ -2,17 +2,39 @@
 
 A small, dependency-free Go CLI for downloading YouTube video thumbnails.
 
-## Build
+## Prerequisites
+
+- Go 1.21+ (`go version` to check; install with `brew install go`)
+
+## Quick start
+
+The fastest way to try it — `go run` compiles and runs in one step, no binary to manage:
 
 ```sh
-go build ./cmd/yt-thumb-down
+go run ./cmd/yt-thumb-down https://youtu.be/dQw4w9WgXcQ
 ```
+
+That saves a thumbnail under `./out/`. That's it.
+
+## Build a binary
+
+When you want a reusable executable instead of `go run`:
+
+```sh
+go build ./cmd/yt-thumb-down    # produces ./yt-thumb-down in the current dir
+./yt-thumb-down <url-or-id>     # run it (note the ./ — it's a local file)
+```
+
+To run it from anywhere as just `yt-thumb-down`, move it onto your PATH, e.g.
+`go install ./cmd/yt-thumb-down` (installs to `$(go env GOPATH)/bin`).
 
 ## Usage
 
 ```sh
-yt-thumb-down [flags] <url-or-id>
+yt-thumb-down [flags] <url-or-id>      # or: go run ./cmd/yt-thumb-down [flags] <url-or-id>
 ```
+
+Run with no arguments (or a bad one) to print the built-in help.
 
 Accepts any common YouTube URL form or a bare 11-character video ID:
 
