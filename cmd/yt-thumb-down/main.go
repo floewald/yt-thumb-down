@@ -1,4 +1,4 @@
-// Command yt-downloader downloads YouTube video thumbnails.
+// Command yt-thumb-down downloads YouTube video thumbnails.
 package main
 
 import (
@@ -9,8 +9,8 @@ import (
 	"os"
 	"time"
 
-	"github.com/floewald/yt-downloader/internal/thumbnail"
-	"github.com/floewald/yt-downloader/internal/video"
+	"github.com/floewald/yt-thumb-down/internal/thumbnail"
+	"github.com/floewald/yt-thumb-down/internal/video"
 )
 
 func main() {
@@ -21,11 +21,11 @@ func main() {
 }
 
 func run(args []string) error {
-	fs := flag.NewFlagSet("yt-downloader", flag.ContinueOnError)
+	fs := flag.NewFlagSet("yt-thumb-down", flag.ContinueOnError)
 	out := fs.String("out", "./out", "output directory")
 	res := fs.String("res", "maxres", "resolution: maxres|hq|sd|mq|all")
 	fs.Usage = func() {
-		fmt.Fprintf(fs.Output(), "Usage: yt-downloader [flags] <url-or-id>\n\nFlags:\n")
+		fmt.Fprintf(fs.Output(), "Usage: yt-thumb-down [flags] <url-or-id>\n\nFlags:\n")
 		fs.PrintDefaults()
 	}
 	if err := fs.Parse(args); err != nil {

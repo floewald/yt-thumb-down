@@ -3,7 +3,7 @@ package main
 import (
 	"testing"
 
-	"github.com/floewald/yt-downloader/internal/thumbnail"
+	"github.com/floewald/yt-thumb-down/internal/thumbnail"
 )
 
 func TestResolutions(t *testing.T) {

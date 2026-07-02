@@ -2,7 +2,7 @@
 /out/
 
 # Build artifacts
-/yt-downloader
+/yt-thumb-down
 /bin/
 *.exe
 *.test

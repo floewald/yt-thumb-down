@@ -1,17 +1,17 @@
-# yt-downloader
+# yt-thumb-down
 
 A small, dependency-free Go CLI for downloading YouTube video thumbnails.
 
 ## Build
 
 ```sh
-go build ./cmd/yt-downloader
+go build ./cmd/yt-thumb-down
 ```
 
 ## Usage
 
 ```sh
-yt-downloader [flags] <url-or-id>
+yt-thumb-down [flags] <url-or-id>
 ```
 
 Accepts any common YouTube URL form or a bare 11-character video ID:
@@ -37,10 +37,10 @@ If `maxres` is requested but unavailable, it falls back to `hq`.
 
 ```sh
 # Highest resolution (falls back to hq if unavailable)
-yt-downloader https://youtu.be/dQw4w9WgXcQ
+yt-thumb-down https://youtu.be/dQw4w9WgXcQ
 
 # All resolutions into a custom directory
-yt-downloader --res all --out ./thumbs https://youtu.be/dQw4w9WgXcQ
+yt-thumb-down --res all --out ./thumbs https://youtu.be/dQw4w9WgXcQ
 ```
 
 ## Test
